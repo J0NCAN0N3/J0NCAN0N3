@@ -1,1 +1,2 @@
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31kgbdnz2nsihksauvdgx5votw34&cover_image=true&theme=novatorem&show_offline=true&background_color=163070&interchange=false&profanity=false&hide_remaster=false&bar_color=153a6e&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 <img width="640" height="360" alt="697cb01edaa30cd11c5c06cc5b924411" src="https://github.com/user-attachments/assets/569ca65d-110c-4d21-89ec-56a1b19d53b7" />
